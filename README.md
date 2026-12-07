@@ -27,7 +27,8 @@
 Crucible or Crux Immissa <br><sub>call me gema <ins>if i don't know u</ins> as a friend or an acquaintance</sub><br>
 <br> In general, opening this is useless because <br>you're supposed to gather more information in the fluffle now. <br><br>I may be blunt and careless towards other people <br>but I am always nice in the ending! Okay go read the fluffle now<br><br>
 AND PLEASE CLOSE THIS RESPECTFULLY THE TEXT ARE <B>SHIVERING IN FEAR</B> <br><br>
-     <img width="427" alt="image" src="https://github.com/user-attachments/assets/36147064-8fd5-45b0-96a5-81fb7d5b570a"  align="center"/><br><br>
+
+<img src="https://github.com/user-attachments/assets/d493b785-6bf7-4167-9f71-3a28ae6c014b"  width="427" align="center"/><br><br>
 
      
 [<sub>me<sub>](https://spacehey.com/gemapradana) [<sub>hachi<sub>](https://mail.google.com/mail/u/0?ui=2&ik=84e4ec8daa&attid=0.1&permmsgid=msg-f:1880273463635737612&th=1a1812c0c899fc0c&view=fimg&fur=ip&permmsgid=msg-f:1880273463635737612&sz=s0-l75-ft&attbid=ANGjdJ_c9Sh9roh6MgMtDBEA8lbOXcfFcsS9zhfJ_9V56JnXRt3fQ7L_b1clm8dHAbcqNYOUF3eTT15o4LHKq9vidyH_tYLU5UxHU31ruiMnlAqgn4jSBdClarJXbCQ&disp=emb&realattid=ii_1a1812b99534ac2a5f61&zw=)
