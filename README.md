@@ -19,7 +19,7 @@
  <div align="center"><img src="https://klasika.kompas.id/wp-content/uploads/2025/08/STILL-3.webp" width="230">
 
 
- [NEKO](https://crucible.nekoweb.org/cruximmissa) [<sub>follow me</sub>](https://github.com/tinggal-meninggal) [<sub>carrd</sub>](https://tinggalmeninggal.carrd.co) [<sub>fluffle</sub>](https://fluffle.cc/spike-spiegel)
+ [猫](https://crucible.nekoweb.org/cruximmissa) [<sub>follow me</sub>](https://github.com/tinggal-meninggal) [<sub>carrd</sub>](https://tinggalmeninggal.carrd.co) [<sub>fluffle</sub>](https://fluffle.cc/spike-spiegel)
  </div> 
 
  <div align="center"><details>
