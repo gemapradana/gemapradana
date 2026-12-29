@@ -9,7 +9,6 @@
    
  
 [![Hits](https://hits.sh/github.com/hiopes.svg?label=SINS&extraCount=-4847&color=421414&labelColor=121111)](https://hits.sh/github.com/hiopes/) </div> 
-<br>
 <div align="left">
 <a href="https://crucible.nekoweb.org/cruximmissa.html">
   <img src="https://gifcity.carrd.co/assets/images/gallery10/5146d312.gif?v=3fc8f5cd" alt="">
@@ -20,7 +19,7 @@
     <a href="https://github.com/tinggal-meninggal">
   <img src="https://gifcity.carrd.co/assets/images/gallery10/1911edc0.gif?v=3fc8f5cd" alt="">
 </a>
-</div>
+</div><br>
 
  
  <div align="left"><img src="https://github.com/user-attachments/assets/90719758-1f33-4cf6-9124-b3eb4af44439">
